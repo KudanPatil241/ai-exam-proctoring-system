@@ -1,0 +1,19 @@
+# Ignore datasets
+data/
+
+# Ignore model weights
+models/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
